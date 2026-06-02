@@ -1,0 +1,27 @@
+.box{
+    width: 500px;
+    height: 500px;
+    border: 1px solid grey;
+    margin: auto;
+    border-radius: 100%;
+    box-shadow: 0 0 10px rgb(245, 237, 21);
+    padding: 15px;
+    position: relative;
+    box-sizing: border-box;
+
+} 
+.box > img {
+    object-fit: cover;
+    width: 100%;
+    border-radius: 100%;
+    height: 100%;
+}
+.box > .dot {
+    height: 20%;
+    width: 20%;
+    background-color: rgb(27, 211, 39);
+    position: absolute;
+    right: 15px;
+    bottom: 15px;
+    border-radius: 100%;
+}

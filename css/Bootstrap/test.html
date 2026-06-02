@@ -1,0 +1,274 @@
+[5/27/2026 11:05 PM] Sar Vanchin( ស​ វណ្ណជីន): <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sneaker Shop</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Poppins',sans-serif;
+    }
+
+    body{
+      background:#f5f5f5;
+    }
+
+    /* Navbar */
+    nav{
+      width:100%;
+      background:#fff;
+      padding:18px 70px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      box-shadow:0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    .logo{
+      font-size:32px;
+      font-weight:700;
+      color:#000;
+    }
+
+    .nav-links{
+      display:flex;
+      gap:35px;
+      align-items:center;
+    }
+
+    .nav-links a{
+      text-decoration:none;
+      color:#000;
+      font-weight:500;
+      transition:0.3s;
+    }
+
+    .nav-links a:hover{
+      color:#ff6600;
+    }
+
+    .right-nav{
+      display:flex;
+      align-items:center;
+      gap:20px;
+    }
+
+    .login{
+      text-decoration:none;
+      color:#000;
+      font-weight:600;
+    }
+
+    .btn{
+      background:#ff6600;
+      color:#fff;
+      padding:10px 22px;
+      border-radius:30px;
+      text-decoration:none;
+      font-weight:600;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:#e65c00;
+    }
+
+    /* Hero Section */
+    .hero{
+      width:100%;
+      padding:50px 70px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      gap:40px;
+    }
+
+    .hero-text{
+      width:55%;
+    }
+
+    .hero-text h1{
+      color:#ff6600;
+      font-size:55px;
+      font-weight:800;
+      line-height:1.2;
+    }
+
+    .hero-text h2{
+      margin-top:10px;
+      font-size:36px;
+      color:#b87800;
+      font-weight:700;
+    }
+
+    .hero-text p{
+      margin-top:20px;
+      color:#555;
+      line-height:1.8;
+      font-size:15px;
+    }
+
+    .buttons{
+      margin-top:30px;
+      display:flex;
+      gap:20px;
+    }
+
+    .stats{
+      margin-top:50px;
+      display:flex;
+      gap:80px;
+    }
+
+    .stat h3{
+      font-size:40px;
+      color:#222;
+    }
+
+    .stat p{
+      margin-top:5px;
+      color:#666;
+      font-size:15px;
+    }
+
+    .rating{
+      color:#ff9900;
+      font-size:28px;
+    }
+
+    /* Image Side */
+    .hero-image{
+      width:40%;
+      background:#fff;
+      padding:20px;
+      border-radius:10px;
+      box-shadow:0 5px 20px rgba(0,0,0,0.1);
+      text-align:center;
+    }
+
+    .hero-image img{
+      width:100%;
+    }
+
+    .hero-image h1{
+      margin-top:10px;
+      font-size:60px;
+      font-weight:800;
+      color:#000;
+    }
+
+    @media(max-width:900px){
+
+      nav{
+        padding:20px;
+      }
+
+      .hero{
+        flex-direction:column;
+        padding:40px 20px;
+      }
+
+      .hero-text,
+      .hero-image{
+        width:100%;
+      }
+
+      .hero-text h1{
+        font-size:40px;
+      }
+
+      .hero-text h2{
+        font-size:28px;
+      }
+
+      .stats{
+        flex-direction:column;
+        gap:30px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav>
+
+    <div class="logo">Shop</div>
+
+    <div class="nav-links">
+      <a href="#">Feature</a>
+      <a href="#">Home</a>
+      <a href="#">Menu</a>
+    </div>
+
+    <div class="right-nav">
+      <a href="#" class="login">Login</a>
+      <a href="#" class="btn">Order Now</a>
+    </div>
+
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+
+    <!-- Left -->
+    <div class="hero-text">
+
+      <h1>NEW COLLECTION 2026</h1>
+
+      <h2>Premium Collcetion built for comfort and style.</h2>
+
+      <p>
+        Discover premium sneakers, speed, and everyday fashion.
+        Modern shoe poster design for fashion brands and footwear
+        advertising. Clean, minimal, and high-conversion visual made
+        for Pinterest marketing, product promotion, and brand awareness.
+      </p>
+
+      <div class="buttons">
+        <a href="#" class="btn">Explore</a>
+        <a href="#" class="btn">Shop Now</a>
+      </div>
+
+      <div class="stats">
+
+        <div class="stat">
+          <h3>1000+</h3>
+          <p>Shop Online</p>
+        </div>
+
+        <div class="stat">
+          <h3>90K+</h3>
+          <p>Customer</p>
+        </div>
+
+        <div class="stat">
+          <div class="rating">★★★★★</div>
+          <h3>(999K+)</h3>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- Right -->
+    <div class="hero-image">
+
+      <img src="https://static.nike.com/a/images/t_PDP_1728_v1/f_auto,q_auto:eco/5b6f0fd0-8a5c-4c42-9d0c-0d0a4db9d6c5/air-jordan-1-mid-shoes-SQf7DM.png" alt="shoe">
+
+      <h1>JUST DO IT!!</h1>
+
+    </div>
+
+  </section>
+
+</body>
+</html>
